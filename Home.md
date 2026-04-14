@@ -1,3 +1,3 @@
-Welcome to the cdsp-Game wiki!
+## Documentación del proyecto
 
-[Documentación Proyecto cdsp-Game](Documentación Proyecto cdsp‐Game)
+[Ver documentación completa del proyecto CDSP Game](Documentación-Proyecto-cdsp-Game)
